@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">مدرسة جعفر</string>
+    <string name="school_subtitle">بوابة الإدارة المدرسية الذكية</string>
+    <string name="academic_term">الفصل الدراسي الأول • ٢٠٢٦</string>
+    <string name="nav_dashboard">الرئيسية</string>
+    <string name="nav_students">الطلاب</string>
+    <string name="nav_attendance_schedule">الحضور</string>
+    <string name="nav_rosters">الكشوفات</string>
+    <string name="nav_staff_classes">الكادر</string>
+    <string name="action_add_student">إضافة طالب</string>
+    <string name="action_add_teacher">إضافة معلم</string>
+    <string name="action_add_class">إضافة فصل</string>
+    <string name="action_add_announcement">إعلان جديد</string>
+    <string name="action_add_lesson">إضافة حصة</string>
+    <string name="action_add_grade">إضافة درجة</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_edit">تعديل</string>
+    <string name="cd_school_logo">شعار مدرسة جعفر</string>
+    <string name="cd_school_hero">صورة مبنى مدرسة جعفر</string>
+    <string name="cd_empty_state">لا توجد بيانات مطابقة</string>
+</resources>

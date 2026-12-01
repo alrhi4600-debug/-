@@ -1,0 +1,6 @@
+{
+  "name": "مدرسة جعفر",
+  "description": "تطبيق متكامل لإدارة مدرسة جعفر لمتابعة الطلاب والمعلمين والحضور والدرجات والجدول الدراسي",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
